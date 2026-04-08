@@ -1,0 +1,26 @@
+{
+  "best_model": "Random Forest",
+  "auc": 0.9378,
+  "accuracy": 0.963,
+  "avg_precision": 0.9146,
+  "cv_auc": 0.955,
+  "features": [
+    "Age",
+    "Income",
+    "LoanAmount",
+    "CreditScore",
+    "YearsExperience",
+    "LoanTerm",
+    "ExistingDebts",
+    "DebtToIncomeRatio",
+    "LoanToIncome",
+    "Education",
+    "EmploymentType",
+    "MaritalStatus",
+    "LoanPurpose"
+  ],
+  "class_distribution": {
+    "0_rejected": 3079,
+    "1_approved": 921
+  }
+}
